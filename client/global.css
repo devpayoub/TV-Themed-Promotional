@@ -1,0 +1,125 @@
+/* VCR OSD Mono Font */
+@font-face {
+  font-family: 'VCR OSD Mono';
+  src: url('/VCR_OSD_MONO_1.001.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme with dark TV-style aesthetic
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   */
+  :root {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 0%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 0%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 0 0% 15%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 100%;
+    --input: 0 0% 20%;
+    --ring: 0 0% 100%;
+
+    --radius: 25px;
+
+    /* Custom TV theme colors */
+    --tv-screen-glow: 0 0% 100%;
+    --tv-border: 0 0% 100% / 0.35;
+    --tv-button: 0 0% 0% / 0.2;
+    --tv-glass: 0 0% 0% / 0.5;
+  }
+
+  .dark {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 0%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 0%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 0 0% 15%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 100%;
+    --input: 0 0% 20%;
+    --ring: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family: 'VCR OSD Mono', sans-serif !important;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'VCR OSD Mono', sans-serif !important;
+  }
+
+  html, body {
+    overflow-x: hidden;
+    font-family: 'VCR OSD Mono', sans-serif !important;
+  }
+
+  /* Force font on all text elements */
+  h1, h2, h3, h4, h5, h6, p, span, div, button, a, input, textarea, label {
+    font-family: 'VCR OSD Mono', sans-serif !important;
+  }
+
+  /* Override any Tailwind font classes */
+  .font-light, .font-normal, .font-medium, .font-semibold, .font-bold {
+    font-family: 'VCR OSD Mono', sans-serif !important;
+  }
+}
+
+@layer utilities {
+
+  .glass-blur {
+    backdrop-filter: blur(2px);
+    background: rgba(0, 0, 0, 0.2);
+  }
+  
+  .tv-border {
+    border: 1px solid rgba(255, 255, 255, 0.35);
+  }
+  
+  .profile-glow {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid #fff;
+  }
+}
